@@ -1,14 +1,16 @@
 
 ![](preview.png)
 
-# Approvazione Bancaria
+# Bank Loan Approval
 
-## Descrizione
+## Description
 
-Ho chiesto all'IA di darmi un esercizio/progetto per allenarmi su tuttò ciò che avevo già imparato bene su Javascript e ciò è saltato fuori.
+I asked AI to give me a project idea to test everything I had learned and mastered in JavaScript up to that point. This is what came out of it.
 
-Una fittizia App Bancaria che permette di gestire i dati del cliente per capire, in base alla politica della propria banca, se approvare o meno un prestito.
+A fictional banking application designed to manage customer information and determine whether a loan application should be approved or rejected, based on the bank's predefined lending policies.
 
-Sono presenti le apposite barre per inserire i dati necessari del cliente, compreso un menù a tendina per dichiarare se il cliente ha garante o meno, il tutto calcolato con il classico tasto "Calcola" e subito sotto è presente un display che mostra l'esito, specificando in caso positivo, la Rata Mensile in Euro.
+The interface includes dedicated input fields for the required customer information, along with a dropdown menu to specify whether the applicant has a guarantor.
 
-Per rendere subito l'idea di un risultato, ho già inserito dei valori predefiniti che si trovano perfettamente al limite tra approvazione e rifiuto, dove calcolando subito si ottiene l'esito positivo, mentre rimuovendo la presenza del garante si ottiene l'esito negativo.
+All calculations are performed using a standard "CALCULATE" button, with a result display directly below showing the outcome. If the application is approved, the display also specifies the monthly installment amount in euros.
+
+To demonstrate the application immediately, I've included predefined values that sit right at the approval threshold. Running the calculation initially produces an approval, while removing the guarantor results in a rejection.
